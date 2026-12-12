@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedWhite Labs</title>
+<meta name="description" content="Capto: Windows için ekran görüntüsü ve ekran kaydı. Lenso: Windows için fotoğraf, video ve müzik görüntüleyici. Ücretsiz ve Türkçe.">
+<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto ve Lenso. Windows için, ücretsiz ve Türkçe."><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/capto/img/galeri.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'%3E%3Cpath fill='%23d3202f' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23fff' d='M1 0h1v2H1z'/%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; background: #1a1a1a; color: #ececec; font: 400 17px/1.5 Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif; }
+  h1, h2, p { margin: 0; }
+  a { color: inherit; text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+  .top, .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; padding: 18px var(--g); }
+  :root { --g: clamp(20px, 3vw, 44px); }
+  h1 { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 20px; font-weight: 600; }
+  h1 i { width: 22px; height: 22px; background: linear-gradient(90deg, #d3202f 50%, #fff 50%); }
+  .apps { display: grid; grid-template: auto minmax(300px, 1fr) auto / 1fr 1fr; }
+  .app { display: grid; grid-row: span 3; grid-template-rows: subgrid; min-width: 0; background: #242424; }
+  .app + .app { background: #161616; }
+  .head { display: grid; grid-template-columns: 52px 1fr; gap: 0 20px; align-items: start; align-content: start; padding: 38px var(--g) 34px; }
+  .head img { width: 52px; height: 52px; }
+  h2 { font-size: 46px; font-weight: 600; line-height: 1; }
+  .head p { grid-column: 2; margin-top: 12px; max-width: 40ch; color: #c4c4c4; }
+  .shot { position: relative; display: block; overflow: hidden; margin-left: var(--g); }
+  .shot img { position: absolute; left: 0; top: 0; width: auto; min-width: 100%; max-width: none; height: 109%; object-fit: cover; object-position: 0 0; }
+  .lenso .shot img { height: 122%; }
+  .cmds { display: flex; background: #1a1a1a; } .lenso .cmds { background: #1f1f1f; }
+  .cmds a { display: flex; flex-direction: column; justify-content: center; min-height: 72px; padding: 10px 26px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+  .cmds a:hover { background: #333; }
+  .cmds span { font-weight: 400; font-size: 14px; color: #9c9c9c; }
+  .cmds .dl { padding-left: var(--g); padding-right: 34px; font-size: 19px; background: #e5653f; color: #fff; } .cmds .dl span { color: #ffe9e2; } .cmds .dl:hover { background: #ef7450; }
+  .lenso .dl { background: #e0a458; color: #22160a; } .lenso .dl span { color: #22160a; } .lenso .dl:hover { background: #ecb56e; }
+  .foot p { margin-right: auto; } .foot { color: #bdbdbd; padding-block: 22px; } .foot b { color: #fff; font-weight: 600; }
+  @media (max-width: 820px) {
+    .apps { display: block; }
+    .app { grid-template-rows: auto 62vw auto; }
+    h2 { font-size: 38px; } .head { padding-block: 30px 26px; }
+    .cmds a { padding-inline: 16px; } .cmds .dl { padding-right: 22px; }
+  }
+</style>
+</head>
+<body>
+<header class="top"><h1><i></i>RedWhite Labs</h1><a href="https://github.com/RedWhiteLabs">GitHub</a></header>
+<main class="apps">
+  <section class="app capto">
+    <div class="head"><img src="/capto/img/icon.png" alt=""><h2>Capto</h2><p>Windows için ekran görüntüsü ve ekran kaydı. PrtScn’e bas, alanı seç, yapıştır.</p></div>
+    <a class="shot" href="/capto/"><img src="/capto/img/galeri.webp" width="1920" height="1230" alt="Capto galerisi, görüntüler günlere göre dizili"></a>
+    <nav class="cmds" aria-label="Capto"><a class="dl" href="https://github.com/RedWhiteLabs/capto/releases/latest/download/CaptoSetup.exe">İndir<span>Ücretsiz, 7 MB</span></a><a href="/capto/">Tanıtım<span>Neler yapar</span></a><a href="https://github.com/RedWhiteLabs/capto/releases">Yenilikler<span>Sürüm notları</span></a></nav>
+  </section>
+  <section class="app lenso">
+    <div class="head"><img src="/lenso/img/icon.png" alt=""><h2>Lenso</h2><p>Windows için fotoğraf, video ve müzik görüntüleyici. iPhone fotoğraflarını (HEIC) ek bir şey kurmadan açar.</p></div>
+    <a class="shot" href="/lenso/"><img src="/lenso/img/uygulama.webp" width="1400" height="892" alt="Lenso’da açık bir fotoğraf, altta klasördeki diğerleri"></a>
+    <nav class="cmds" aria-label="Lenso"><a class="dl" href="https://github.com/RedWhiteLabs/lenso/releases/latest/download/LensoSetup.exe">İndir<span>Ücretsiz, 43 MB</span></a><a href="/lenso/">Tanıtım<span>Neler yapar</span></a><a href="https://github.com/RedWhiteLabs/lenso/releases">Yenilikler<span>Sürüm notları</span></a></nav>
+  </section>
+</main>
+<footer class="foot"><p><b>İş Bizde</b>, Bursa’da web tasarım ve yazılım.</p><a href="https://isbizde.com">isbizde.com</a><a href="mailto:admin@isbizde.com">admin@isbizde.com</a></footer>
+</body>
+</html>
