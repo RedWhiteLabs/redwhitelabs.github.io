@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RedWhite Labs</title>
 <meta name="description" content="Capto: Ekran görüntüsü ve ekran kaydı. Lenso: Fotoğraf, video ve müzik görüntüleyici. Ücretsiz ve Türkçe.">
-<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto ve Lenso. Ücretsiz ve Türkçe."><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/capto/img/galeri.webp">
+<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto, Lenso, SOHBO, RWAFlix"><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/img/paylasim.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'%3E%3Cpath fill='%23d3202f' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23fff' d='M1 0h1v2H1z'/%3E%3C/svg%3E">
 <style>
   * { box-sizing: border-box; }
@@ -17,7 +17,7 @@
   :root { --g: clamp(20px, 3vw, 44px); }
   h1 { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 20px; font-weight: 600; }
   h1 i { width: 22px; height: 22px; background: linear-gradient(90deg, #d3202f 50%, #fff 50%); }
-  .apps { display: grid; grid-template: auto minmax(300px, 1fr) auto / 1fr 1fr; }
+  .apps { display: grid; grid-template: auto minmax(360px, 1fr) auto auto / 1fr 1fr; }
   .app { display: grid; grid-row: span 3; grid-template-rows: subgrid; min-width: 0; background: #242424; }
   .app + .app { background: #161616; }
   .head { display: grid; grid-template-columns: 52px 1fr; gap: 0 20px; align-items: start; align-content: start; padding: 38px var(--g) 34px; }
@@ -33,6 +33,10 @@
   .cmds span { font-weight: 400; font-size: 14px; color: #9c9c9c; }
   .cmds .dl { padding-left: var(--g); padding-right: 34px; font-size: 19px; background: #e5653f; color: #fff; } .cmds .dl span { color: #ffe9e2; } .cmds .dl:hover { background: #ef7450; }
   .lenso .dl { background: #e0a458; color: #22160a; } .lenso .dl span { color: #22160a; } .lenso .dl:hover { background: #ecb56e; }
+  .site { display: grid; grid-template-rows: 1fr auto; min-height: 250px; padding: 38px var(--g) 26px; background: #1d2330; }
+  .site.flix { background: #b3202a; } .flix h2 em { font-style: normal; color: #14060a; }
+  .site p { margin-top: 14px; max-width: 46ch; color: #c9ced8; } .site.flix p { color: #ffe3e3; }
+  .site a { justify-self: start; font-weight: 600; font-size: 19px; } .site span { margin-left: 12px; font-size: 14px; font-weight: 400; }
   .foot p { margin-right: auto; } .foot { color: #bdbdbd; padding-block: 22px; } .foot b { color: #fff; font-weight: 600; }
   @media (max-width: 820px) {
     .apps { display: block; }
@@ -55,6 +59,8 @@
     <a class="shot" href="/lenso/"><img src="/lenso/img/uygulama.webp" width="1400" height="892" alt="Lenso’da açık bir fotoğraf, altta klasördeki diğerleri"></a>
     <nav class="cmds" aria-label="Lenso"><a class="dl" href="https://github.com/RedWhiteLabs/lenso/releases/latest/download/LensoSetup.exe">İndir<span>Ücretsiz, 43 MB</span></a><a href="/lenso/">Tanıtım<span>Neler yapar</span></a><a href="https://github.com/RedWhiteLabs/lenso/releases">Yenilikler<span>Sürüm notları</span></a></nav>
   </section>
+  <section class="site"><div><h2>SOHBO</h2><p>Oyuncuların sosyal medyası. Oyun, sohbet ve topluluk aynı yerde, tek hesapla.</p></div><div><a href="https://sohbo.com">sohbo.com</a></div></section>
+  <section class="site flix"><div><h2>RWA<em>Flix</em></h2><p>Görsel romanlar ve hikâye odaklı oyunlar, Türkçe çevirileriyle.</p></div><div><a href="https://rwaflix.com">rwaflix.com</a><span>+18</span></div></section>
 </main>
 <footer class="foot"><p>Hata bildir</p><a href="https://github.com/RedWhiteLabs/capto/issues">Capto</a><a href="https://github.com/RedWhiteLabs/lenso/issues">Lenso</a></footer>
 </body>
