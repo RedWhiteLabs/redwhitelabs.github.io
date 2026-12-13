@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RedWhite Labs</title>
-<meta name="description" content="Capto: Ekran görüntüsü ve ekran kaydı. Lenso: Fotoğraf, video ve müzik görüntüleyici. Fabro: dosya dönüştürücü. Ücretsiz ve Türkçe.">
-<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto, Lenso, Fabro, SOHBO, RWAFlix"><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/img/paylasim.png">
+<meta name="description" content="Capto: Ekran görüntüsü ve ekran kaydı. Lenso: Fotoğraf, video ve müzik görüntüleyici. Fabro: dosya dönüştürücü. Diskwise: dosya arama. Ücretsiz ve Türkçe.">
+<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto, Lenso, Fabro, Diskwise, SOHBO, RWAFlix"><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/img/paylasim.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'%3E%3Cpath fill='%23d3202f' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23fff' d='M1 0h1v2H1z'/%3E%3C/svg%3E">
 <style>
   * { box-sizing: border-box; }
@@ -36,6 +36,9 @@
   .fabro { grid-column: span 2; grid-row: auto; grid-template: 1fr auto / 1fr 1fr; min-height: 380px; }
   .fabro .shot { grid-row: 1 / span 2; grid-column: 2; margin-left: 0; } .fabro .shot img { height: 165%; }
   .fabro .dl { background: #dfae3c; color: #1f1a0c; } .fabro .dl span { color: #1f1a0c; } .fabro .dl:hover { background: #ebbd50; }
+  .diskwise { grid-column: span 2; grid-row: auto; grid-template: 1fr auto / 1fr 1fr; min-height: 380px; } .app.diskwise { background: #242424; }
+  .diskwise .shot { grid-row: 1 / span 2; grid-column: 1; margin: 38px 0 0 var(--g); } .diskwise .shot img { height: auto; width: 100%; }
+  .diskwise .head, .diskwise .cmds { grid-column: 2; } .diskwise .dl { background: #2270bd; } .diskwise .dl span { color: #fff; } .diskwise .dl:hover { background: #2878c6; }
   .site { display: grid; grid-template-rows: 1fr auto; min-height: 250px; padding: 38px var(--g) 26px; background: #1d2330; }
   .site.flix { background: #b3202a; } .flix h2 em { font-style: normal; color: #14060a; }
   .site p { margin-top: 14px; max-width: 46ch; color: #c9ced8; } .site.flix p { color: #ffe3e3; }
@@ -44,6 +47,7 @@
   @media (max-width: 820px) {
     .apps { display: block; }
     .app { grid-template-rows: auto 62vw auto; } .fabro { grid-template: auto 62vw auto / 1fr; } .fabro .shot { grid-area: 2 / 1; margin-left: var(--g); } .fabro .cmds { grid-row: 3; }
+    .diskwise { grid-template: auto 62vw auto / 1fr; } .diskwise .shot { grid-area: 2 / 1; margin-top: 0; } .diskwise .head, .diskwise .cmds { grid-column: 1; } .diskwise .cmds { grid-row: 3; }
     h2 { font-size: 38px; } .head { padding-block: 30px 26px; }
     .cmds a { padding-inline: 16px; } .cmds .dl { padding-right: 22px; }
   }
@@ -67,9 +71,14 @@
     <a class="shot" href="/fabro/"><img src="/fabro/img/uygulama.webp" width="1856" height="1248" alt="Fabro’da dönüştürülmüş dosyalar"></a>
     <nav class="cmds" aria-label="Fabro"><a class="dl" href="https://github.com/RedWhiteLabs/fabro/releases/latest/download/FabroSetup.exe">İndir<span>Ücretsiz, 68 MB</span></a><a href="/fabro/">Tanıtım<span>Neler yapar</span></a><a href="https://github.com/RedWhiteLabs/fabro/releases">Yenilikler<span>Sürüm notları</span></a></nav>
   </section>
+  <section class="app diskwise">
+    <div class="head"><img src="/diskwise/img/icon.png" alt=""><h2>Diskwise</h2><p>Bütün disklerde yazarken dosya bulur, neyin yer kapladığını gösterir. Alt Boşluk ile her yerden açılır.</p></div>
+    <a class="shot" href="/diskwise/"><img src="/diskwise/img/uygulama.webp" width="1520" height="1000" alt="Diskwise hızlı arama, farklı disklerde bulunan dosyalar"></a>
+    <nav class="cmds" aria-label="Diskwise"><a class="dl" href="https://github.com/RedWhiteLabs/diskwise/releases/latest/download/DiskwiseSetup.exe">İndir<span>Ücretsiz, 8 MB</span></a><a href="/diskwise/">Tanıtım<span>Neler yapar</span></a><a href="https://github.com/RedWhiteLabs/diskwise/releases">Yenilikler<span>Sürüm notları</span></a></nav>
+  </section>
   <section class="site"><div><h2>SOHBO</h2><p>Oyuncuların sosyal medyası. Oyun, sohbet ve topluluk aynı yerde, tek hesapla.</p></div><div><a href="https://sohbo.com">sohbo.com</a></div></section>
   <section class="site flix"><div><h2>RWA<em>Flix</em></h2><p>Görsel romanlar ve hikâye odaklı oyunlar, Türkçe çevirileriyle.</p></div><div><a href="https://rwaflix.com">rwaflix.com</a><span>+18</span></div></section>
 </main>
-<footer class="foot"><p>Hata bildir</p><a href="https://github.com/RedWhiteLabs/capto/issues">Capto</a><a href="https://github.com/RedWhiteLabs/lenso/issues">Lenso</a><a href="https://github.com/RedWhiteLabs/fabro/issues">Fabro</a></footer>
+<footer class="foot"><p>Hata bildir</p><a href="https://github.com/RedWhiteLabs/capto/issues">Capto</a><a href="https://github.com/RedWhiteLabs/lenso/issues">Lenso</a><a href="https://github.com/RedWhiteLabs/fabro/issues">Fabro</a><a href="https://github.com/RedWhiteLabs/diskwise/issues">Diskwise</a></footer>
 </body>
 </html>
