@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RedWhite Labs</title>
 <meta name="description" content="Capto: ekran görüntüsü ve kaydı. Diskwise: dosya arama. Lenso: fotoğraf ve video görüntüleyici. Fabro: dosya dönüştürücü. SOHBO ve RWAFlix.">
-<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto, Diskwise, Lenso, Fabro, Copia, Ponte, SOHBO, RWAFlix"><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/img/kapak.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="RedWhite Labs"><meta property="og:description" content="Capto, Diskwise, Lenso, Fabro, Copia, Ponte, Tempo, SOHBO, RWAFlix"><meta property="og:type" content="website"><meta property="og:url" content="https://redwhitelabs.github.io/"><meta property="og:image" content="https://redwhitelabs.github.io/img/kapak.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'%3E%3Cpath fill='%23d3202f' d='M0 0h1v2H0z'/%3E%3Cpath fill='%23fff' d='M1 0h1v2H1z'/%3E%3C/svg%3E">
 <style>
   /* Altı iş, altı renk, rafta yan yana sırtlar. Seçilen açılır. */
@@ -21,11 +21,11 @@
   .s { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; background: var(--c); color: var(--t); transition: flex-grow .45s cubic-bezier(.2, .8, .2, 1); }
   .s.on { flex-grow: 9; }
   .spine { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
-  .spine b { position: absolute; left: 50%; bottom: 26px; writing-mode: vertical-rl; transform: translateX(-50%) rotate(180deg); font-size: min(6.2vw, 14.5svh); font-weight: 700; line-height: 1; letter-spacing: -.03em; white-space: nowrap; }
+  .spine b { position: absolute; left: 50%; bottom: 26px; writing-mode: vertical-rl; transform: translateX(-50%) rotate(180deg); font-size: min(6.2vw, 14.5svh, 5.18vw); font-weight: 700; line-height: 1; letter-spacing: -.03em; white-space: nowrap; }
   .s:not(.on) .spine:hover { background: rgba(255, 255, 255, .13); }
   .spine:focus-visible { outline: 4px solid var(--t); outline-offset: -10px; }
   .s.on .spine { visibility: hidden; } .s:not(.on) .in { visibility: hidden; opacity: 0; transition: none; }
-  .in { position: absolute; inset: 0 auto 0 0; width: calc((100vw - var(--m)) * 9 / 14); display: grid; grid-template-rows: auto auto auto minmax(0, 1fr); padding: 26px 0 0 clamp(24px, 3vw, 48px); transition: opacity .25s .16s; }
+  .in { position: absolute; inset: 0 auto 0 0; width: calc((100vw - var(--m)) * 9 / 17); display: grid; grid-template-rows: auto auto auto minmax(0, 1fr); padding: 26px 0 0 clamp(24px, 3vw, 48px); transition: opacity .25s .16s; }
   h2 { font-size: min(12.5vw, 24svh); font-weight: 700; line-height: 1.02; letter-spacing: -.045em; margin-left: -.04em; }
   .in p { margin-top: 6px; padding-right: 24px; max-width: 35ch; font-size: clamp(21px, 1.9vw, 30px); line-height: 1.28; font-weight: 600; }
   .go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 20px 20px 28px 0; font-weight: 600; } .go span { font-weight: 400; }
@@ -70,6 +70,10 @@
 <section class="s" data-id="ponte" style="--c:#0f7d7a;--t:#fff">
   <button class="spine" aria-expanded="false" aria-controls="ic-ponte"><b>Ponte</b></button>
   <div class="in" id="ic-ponte"><h2>Ponte</h2><p>Telefondan bilgisayara, bilgisayardan telefona. Telefona uygulama kurulmaz.</p><div class="go"><a class="dl" href="https://github.com/RedWhiteLabs/ponte/releases/latest/download/Ponte.msi">Ponte’yi indir</a><span>4 MB, ücretsiz</span><a href="/ponte/">Neler yapar</a><a href="https://github.com/RedWhiteLabs/ponte/issues">Hata bildir</a></div><a class="shot" href="/ponte/" tabindex="-1"><img src="/ponte/img/uygulama.webp" width="1416" height="936" alt="Ponte’de telefondan gelenler"></a></div>
+</section>
+<section class="s" data-id="tempo" style="--c:#8db600;--t:#1a1f05">
+  <button class="spine" aria-expanded="false" aria-controls="ic-tempo"><b>Tempo</b></button>
+  <div class="in" id="ic-tempo"><h2>Tempo</h2><p>Bilgisayarda gün nasıl geçti, kendiliğinden yazar. Hangi programda ne kadar kaldığını gösterir.</p><div class="go"><a class="dl" href="https://github.com/RedWhiteLabs/tempo/releases/latest/download/TempoSetup.exe">Tempo’yu indir</a><span>9 MB, ücretsiz</span><a href="/tempo/">Neler yapar</a><a href="https://github.com/RedWhiteLabs/tempo/issues">Hata bildir</a></div><a class="shot" href="/tempo/" tabindex="-1"><img src="/tempo/img/uygulama.webp" width="1180" height="800" alt="Tempo’da bir günün zaman çizgisi ve programlar"></a></div>
 </section>
 <section class="s" data-id="sohbo" style="--c:#2b3550;--t:#fff">
   <button class="spine" aria-expanded="false" aria-controls="ic-sohbo"><b>SOHBO</b></button>
